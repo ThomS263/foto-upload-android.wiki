@@ -1,0 +1,51 @@
+# Bedienung
+
+## Navigation
+
+Die untere Leiste bietet jederzeit drei Buttons:
+
+| Button | Funktion |
+| --- | --- |
+| ⌂ **Start** | Zur Server-Startseite zurückkehren |
+| ↻ **Neu laden** | Aktuelle Seite neu laden |
+| ⚙ **Einstellungen** | Serverprofile und Adresse verwalten |
+
+Die Zurück-Taste navigiert im WebView, solange Seitenverlauf vorhanden ist; andernfalls wird die App beendet. Links zu anderen Hosts werden im Browser geöffnet.
+
+## Serverprofile
+
+In **Einstellungen** lassen sich Server als benannte Profile speichern, umbenennen, testen und entfernen:
+
+- Textfeld **Name, z. B. Zuhause oder Familie**
+- Textfeld **Serveradresse**
+- Auswahlliste **Bisherige Server auswählen**
+- **QR-Code scannen** übernimmt Scheme und Host einer gescannten Adresse
+- **Speichern und öffnen**, **Verbindung testen**, **Profil aus Liste entfernen**, **Abbrechen**
+
+Nach dem Speichern öffnet die App automatisch den gewählten Server. Profile werden lokal in `SharedPreferences` (`foto_upload_settings`) gespeichert: aktuelle Adresse unter `server`, die Liste unter `servers` und Namen unter `profile:<URL>`.
+
+## Fotos und Videos hochladen
+
+- In der Serveroberfläche **Fotos auswählen** antippen. Die Android-Dateiauswahl erlaubt die Mehrfachauswahl von Bildern und Videos.
+- Für die Kameraaufnahme wird `MediaStore.ACTION_IMAGE_CAPTURE` mit einem internen `ContentProvider` (`content://at.fotoupload.app.camera/capture.jpg`) verwendet. Das Foto landet im Cache der App und wird anschließend übernommen.
+- Aus anderen Apps teilen: **Teilen → Foto-Upload**. Die App liest `ACTION_SEND` bzw. `ACTION_SEND_MULTIPLE` (Bilder/Videos), zeigt nach dem Laden der Startseite eine native Albumauswahl und öffnet das gewünschte Album. Bei Bedarf zuerst anmelden, dann **Fotos auswählen** antippen; die vorgemerkten Dateien werden automatisch übernommen.
+- Während einer Übertragung meldet die Serveroberfläche an die App, dass ein Upload aktiv ist. Der **`UploadService`** läuft als Vordergrunddienst (`dataSync`) mit einer dauerhaften Benachrichtigung „Upload läuft" und meldet nach Abschluss „Upload abgeschlossen".
+
+## Galerie und Downloads
+
+Die Galerie und die Verwaltung sind die Oberfläche des Servers. Downloads werden über den Android-`DownloadManager` in den Ordner **Downloads** gespeichert, mit Abschlussbenachrichtigung. Cookies der Sitzung werden an den Download übergeben. Für ZIP-Downloads ist Foto-Upload Server **3.0.3 oder neuer** erforderlich; die App sendet dazu den User-Agent `FotoUploadAndroid/1`, damit der Server ein kurzfristiges Download-Ticket ausstellt.
+
+## Offline-Fallback
+
+Ist der Server nicht erreichbar, zeigt die App eine Seite **„Server nicht erreichbar"** mit den Optionen **Erneut versuchen** und **Serveradresse ändern**.
+
+## Berechtigungen
+
+Die App benötigt `INTERNET`, `ACCESS_NETWORK_STATE`, `POST_NOTIFICATIONS` (ab Android 13 zur Laufzeit angefragt), `FOREGROUND_SERVICE` und `FOREGROUND_SERVICE_DATA_SYNC`. Cleartext-Traffic ist erlaubt, damit HTTP-Server im lokalen Netz funktionieren; für den Internetzugriff HTTPS verwenden.
+
+## Weiterführende Seiten
+
+- [Installation](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Installation)
+- [Fehlerbehebung](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Fehlerbehebung)
+- [Entwicklung](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Entwicklung)
+- [Bedienung](https://github.com/ThomS263/foto_upload_offiziel/wiki/Bedienung)
