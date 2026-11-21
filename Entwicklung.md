@@ -27,7 +27,7 @@ gradle/wrapper/                       Gradle 8.7
 | `minSdk` | 26 (Android 8.0) |
 | `targetSdk` / `compileSdk` | 35 |
 | `buildToolsVersion` | 35.0.0 |
-| `versionCode` / `versionName` | 8 / 1.5.0 |
+| `versionCode` / `versionName` | 10 / 1.6.1 |
 | Gradle | 8.7 (Wrapper) |
 | Android Gradle Plugin | 8.5.2 |
 | Java (CI) | Temurin 17 |
@@ -48,7 +48,7 @@ Der UI-Code wird programmatisch in Java erstellt; es gibt keine XML-Layouts. `se
 
 ## CI
 
-`.github/workflows/android.yml` läuft bei Push und Pull Request: Checkout, Java 17 (Temurin), `./gradlew assembleDebug --no-daemon`, anschließend Upload der Debug-APK als Artefakt `foto-upload-debug`.
+`.github/workflows/android.yml` baut bei Push und Pull Request die Debug-APK. Der manuell gestartete Workflow `play-store.yml` verwendet ausschließlich hinterlegte Signatur-Secrets, baut ein Release-AAB und prüft dessen Signatur. Der Release-Build deaktiviert externe GitHub-APK-Updates automatisch.
 
 ## Lokaler Build
 
