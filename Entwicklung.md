@@ -27,7 +27,7 @@ gradle/wrapper/                       Gradle 8.7
 | `minSdk` | 26 (Android 8.0) |
 | `targetSdk` / `compileSdk` | 35 |
 | `buildToolsVersion` | 35.0.0 |
-| `versionCode` / `versionName` | 10 / 1.6.1 |
+| `versionCode` / `versionName` | 14 / 1.9.0 |
 | Gradle | 8.7 (Wrapper) |
 | Android Gradle Plugin | 8.5.2 |
 | Java (CI) | Temurin 17 |
@@ -61,6 +61,6 @@ Für einen Server auf dem Entwicklungsrechner im Emulator `http://10.0.2.2:8080`
 
 ## Weiterführende Seiten
 
-- [Android-App](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Home)
-- [Bedienung](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Bedienung)
-- [Entwicklung](https://github.com/ThomS263/foto_upload_offiziel/wiki/Entwicklung)
+- [Android-App](https://github.com/ThomS263/foto-upload-android/wiki/Home)
+- [Bedienung](https://github.com/ThomS263/foto-upload-android/wiki/Bedienung)
+- [Server-Entwicklung](https://github.com/ThomS263/foto-upload/wiki/Entwicklung)

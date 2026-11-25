@@ -1,11 +1,13 @@
 # Foto-Upload für Android – Start
 
-Die Android-App ist die Begleit-App zum selbst betriebenen [Foto-Upload-Server](https://github.com/ThomS263/foto_upload_offiziel/wiki/Home). Beim ersten Start wird die eigene Serveradresse eingegeben; Alben, Upload, Galerie und Verwaltung werden anschließend vom eigenen Server geladen. Die App ist im Grunde ein WebView für die Serveroberfläche, ergänzt um native Android-Funktionen.
+Die Android-App ist die Begleit-App zum selbst betriebenen [Foto-Upload-Server](https://github.com/ThomS263/foto-upload). Beim ersten Start wird die eigene Serveradresse eingegeben; Alben, Upload, Galerie und Verwaltung werden anschließend vom eigenen Server geladen. Die App verbindet die Serveroberfläche mit nativen Android-Funktionen.
 
-- Repository: <https://github.com/ThomS263/foto_upload_offiziell_androidapp>
-- Aktuelle Version: **1.6.1** (`versionCode 10`)
+- Repository: <https://github.com/ThomS263/foto-upload-android>
+- Aktuelle Version: **1.9.0** (`versionCode 14`)
 - Unterstützte Android-Versionen: **Android 8.0 (API 26)** und neuer, Ziel-API 35
-- Server: <https://github.com/ThomS263/foto_upload_offiziel> (ZIP-Downloads benötigen Server ≥ 3.0.3)
+- Server: <https://github.com/ThomS263/foto-upload> (ZIP-Downloads benötigen Server ≥ 3.0.3)
+
+![Einstellungen und Serverprofile](https://raw.githubusercontent.com/ThomS263/foto-upload-android/main/docs/screenshots/einstellungen.png)
 
 ## Funktionen
 
@@ -25,11 +27,15 @@ Die Android-App ist die Begleit-App zum selbst betriebenen [Foto-Upload-Server](
 | 1.5 | Update-Prüfung, native Albumauswahl beim Teilen, Upload-Dienst mit Benachrichtigung |
 | 1.6 | Play-Store-Build, Datenschutzerklärung, Store-Metadaten und signierter AAB-Workflow |
 | 1.6.1 | Getrennte Updatewege für GitHub-APK und Google Play sowie Signaturprüfung |
+| 1.7 | Datenschutz- und Transportprüfung, klarere Sicherheitshinweise |
+| 1.8 | Gehärtete Netzwerkregeln, signierte Releases und überprüfbare Prüfsummen |
+| 1.9 | Gehärtetes WebView, sicherere Dateifreigabe und aktualisierte CI-Laufzeiten |
 
 ## Weiterführende Seiten
 
-- [Installation](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Installation)
-- [Bedienung](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Bedienung)
-- [Fehlerbehebung](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Fehlerbehebung)
-- [Entwicklung](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Entwicklung)
-- [Google-Play-Veröffentlichung](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Google-Play-Veröffentlichung)
+- [Installation](https://github.com/ThomS263/foto-upload-android/wiki/Installation)
+- [Bedienung](https://github.com/ThomS263/foto-upload-android/wiki/Bedienung)
+- [Oberfläche und Screenshots](https://github.com/ThomS263/foto-upload-android/wiki/Oberfläche-und-Screenshots)
+- [Fehlerbehebung](https://github.com/ThomS263/foto-upload-android/wiki/Fehlerbehebung)
+- [Entwicklung](https://github.com/ThomS263/foto-upload-android/wiki/Entwicklung)
+- [Google-Play-Veröffentlichung](https://github.com/ThomS263/foto-upload-android/wiki/Google-Play-Veröffentlichung)

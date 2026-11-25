@@ -4,7 +4,7 @@
 
 Die aktuelle APK wird über GitHub Releases bereitgestellt:
 
-[Aktuelle APK herunterladen](https://github.com/ThomS263/foto_upload_offiziell_androidapp/releases/latest/download/foto-upload-android.apk)
+[Aktuelle APK herunterladen](https://github.com/ThomS263/foto-upload-android/releases/latest/download/foto-upload-android.apk)
 
 Bis zur Veröffentlichung im Google Play Store muss die Installation aus dem verwendeten Browser einmalig erlaubt werden (Android-Einstellung „Unbekannte Apps installieren"). Beim ersten Start öffnet sich automatisch die Einstellungsseite zur Eingabe der Serveradresse.
 
@@ -13,8 +13,8 @@ Bis zur Veröffentlichung im Google Play Store muss die Installation aus dem ver
 Voraussetzungen: Android SDK Platform **35**, Build-Tools **35.0.0**, Android Gradle Plugin **8.5.2**, Gradle **8.7** (Wrapper), JDK **17**.
 
 ```bash
-git clone https://github.com/ThomS263/foto_upload_offiziell_androidapp.git
-cd foto_upload_offiziell_androidapp
+git clone https://github.com/ThomS263/foto-upload-android.git
+cd foto-upload-android
 ./gradlew assembleDebug
 ```
 
@@ -46,6 +46,6 @@ Ab Version 1.5 prüft die App beim Start den GitHub-Release-Endpunkt. Ist eine n
 
 ## Weiterführende Seiten
 
-- [Bedienung](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Bedienung)
-- [Fehlerbehebung](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Fehlerbehebung)
-- [Installation](https://github.com/ThomS263/foto_upload_offiziel/wiki/Installation)
+- [Bedienung](https://github.com/ThomS263/foto-upload-android/wiki/Bedienung)
+- [Fehlerbehebung](https://github.com/ThomS263/foto-upload-android/wiki/Fehlerbehebung)
+- [Server installieren](https://github.com/ThomS263/foto-upload/wiki/Installation)

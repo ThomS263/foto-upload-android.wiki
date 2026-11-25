@@ -45,7 +45,8 @@ Die App benötigt `INTERNET`, `ACCESS_NETWORK_STATE`, `POST_NOTIFICATIONS` (ab A
 
 ## Weiterführende Seiten
 
-- [Installation](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Installation)
-- [Fehlerbehebung](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Fehlerbehebung)
-- [Entwicklung](https://github.com/ThomS263/foto_upload_offiziell_androidapp/wiki/Entwicklung)
-- [Bedienung](https://github.com/ThomS263/foto_upload_offiziel/wiki/Bedienung)
+- [Installation](https://github.com/ThomS263/foto-upload-android/wiki/Installation)
+- [Oberfläche und Screenshots](https://github.com/ThomS263/foto-upload-android/wiki/Oberfläche-und-Screenshots)
+- [Fehlerbehebung](https://github.com/ThomS263/foto-upload-android/wiki/Fehlerbehebung)
+- [Entwicklung](https://github.com/ThomS263/foto-upload-android/wiki/Entwicklung)
+- [Server-Bedienung](https://github.com/ThomS263/foto-upload/wiki/Bedienung)
