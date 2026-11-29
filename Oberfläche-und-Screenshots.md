@@ -1,6 +1,6 @@
 # Oberfläche und Screenshots
 
-Die folgenden Bilder stammen aus dem Test von Foto-Upload **1.9.0** auf einem echten Android-Gerät.
+Die folgenden Bilder zeigen die aktuelle Oberfläche von Foto-Upload **1.10.0** auf einem echten Android-Gerät.
 
 ## Einstellungen und Serverprofile
 
