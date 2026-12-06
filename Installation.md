@@ -10,7 +10,7 @@ Bis zur Veröffentlichung im Google Play Store muss die Installation aus dem ver
 
 ## In Android Studio öffnen
 
-Voraussetzungen: Android SDK Platform **35**, Build-Tools **35.0.0**, Android Gradle Plugin **8.5.2**, Gradle **8.7** (Wrapper), JDK **17**.
+Voraussetzungen: Android SDK Platform **35**, Build-Tools **35.0.0**, Android Gradle Plugin **8.9.3**, Gradle **8.11.1** (Wrapper), JDK **17**.
 
 ```bash
 git clone https://github.com/ThomS263/foto-upload-android.git

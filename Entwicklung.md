@@ -13,9 +13,9 @@ app/
     │   ├── UploadService.java        Vordergrunddienst für Uploads
     │   └── CameraProvider.java       interner ContentProvider für Kameraaufnahmen
     └── res/                          Adapter-Symbol, Farben
-build.gradle                          AGP 8.5.2 (apply false)
+build.gradle                          AGP 8.9.3 (apply false)
 settings.gradle                       Repository-Modus, rootProject.name = FotoUpload
-gradle/wrapper/                       Gradle 8.7
+gradle/wrapper/                       Gradle 8.11.1
 .github/workflows/android.yml         Build-CI
 ```
 
@@ -27,9 +27,9 @@ gradle/wrapper/                       Gradle 8.7
 | `minSdk` | 26 (Android 8.0) |
 | `targetSdk` / `compileSdk` | 35 |
 | `buildToolsVersion` | 35.0.0 |
-| `versionCode` / `versionName` | 15 / 1.10.0 |
-| Gradle | 8.7 (Wrapper) |
-| Android Gradle Plugin | 8.5.2 |
+| `versionCode` / `versionName` | 16 / 1.11.0 |
+| Gradle | 8.11.1 (Wrapper) |
+| Android Gradle Plugin | 8.9.3 |
 | Java (CI) | Temurin 17 |
 | Abhängigkeit | `com.google.android.gms:play-services-code-scanner:16.1.0` |
 
