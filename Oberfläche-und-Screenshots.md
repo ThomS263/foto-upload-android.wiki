@@ -1,6 +1,6 @@
 # Oberfläche und Screenshots
 
-Die folgenden Bilder zeigen die Oberfläche von Foto-Upload **1.11.0** auf einem echten Android-Gerät.
+Die folgenden Bilder zeigen das einheitliche Erscheinungsbild der Foto-Upload-App. Seit **1.12.0** ergänzt eine vierte Navigationsschaltfläche die native Offline-Warteschlange; die vorhandenen Screenshots zeigen weiterhin die Serverprofile und die zentrale Navigation.
 
 ## Einstellungen und Serverprofile
 
