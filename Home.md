@@ -3,7 +3,7 @@
 Die Android-App ist die Begleit-App zum selbst betriebenen [Foto-Upload-Server](https://github.com/ThomS263/foto-upload). Beim ersten Start wird die eigene Serveradresse eingegeben; Alben, Upload, Galerie und Verwaltung werden anschließend vom eigenen Server geladen. Die App verbindet die Serveroberfläche mit nativen Android-Funktionen.
 
 - Repository: <https://github.com/ThomS263/foto-upload-android>
-- Aktuelle Version: **1.11.0** (`versionCode 16`)
+- Aktuelle Version: **1.12.0** (`versionCode 17`)
 - Unterstützte Android-Versionen: **Android 8.0 (API 26)** und neuer, Ziel-API 35
 - Server: <https://github.com/ThomS263/foto-upload> (ZIP-Downloads benötigen Server ≥ 3.0.3)
 
@@ -14,8 +14,9 @@ Die Android-App ist die Begleit-App zum selbst betriebenen [Foto-Upload-Server](
 - Eigene Serverprofile mit Namen (z. B. „Zuhause", „Familie", „Verein"), Test und Auswahl zuvor verwendeter Server.
 - Serveradresse per QR-Code übernehmen.
 - Kameraaufnahme, Foto-/Videoauswahl aus der Mediathek, Galerie und Downloads.
-- Teilen aus anderen Apps: **Teilen → Foto-Upload** vormerken und im gewünschten Album hochladen.
-- Upload läuft als Android-Vordergrunddienst mit Benachrichtigung bei laufender und abgeschlossener Übertragung.
+- Teilen aus anderen Apps: **Teilen → Foto-Upload**, Album wählen und die Medien sofort in die native Offline-Warteschlange übernehmen.
+- WorkManager lädt unabhängig von der WebView weiter, wartet automatisch auf eine Netzwerkverbindung und setzt unterbrochene Einträge fort. Kennwörter sind mit Android Keystore verschlüsselt.
+- Vollständige deutsche und englische Oberfläche mit TalkBack-Beschriftungen für Navigation, Eingabefelder und Statusdialoge.
 - Automatische Update-Prüfung gegen GitHub Releases in der GitHub-APK; der Google-Play-Build aktualisiert ausschließlich über Google Play.
 - Verständliche Verbindungsdiagnose mit Erreichbarkeit, erkannter Serverversion und Hinweis auf HTTPS beziehungsweise lokales HTTP.
 
@@ -33,6 +34,7 @@ Die Android-App ist die Begleit-App zum selbst betriebenen [Foto-Upload-Server](
 | 1.9 | Gehärtetes WebView, sicherere Dateifreigabe und aktualisierte CI-Laufzeiten |
 | 1.10 | Verbesserte Serverdiagnose mit Versions- und Transportanzeige |
 | 1.11 | Modernisiertes Android-Buildsystem, echte Host-Policy-Tests und strengere Prüfung lokaler HTTP-Adressen |
+| 1.12 | Native Offline-Warteschlange, WorkManager-Hintergrundupload, vollständige Übersetzung und TalkBack-Überarbeitung |
 
 ## Weiterführende Seiten
 

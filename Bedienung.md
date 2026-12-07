@@ -2,12 +2,13 @@
 
 ## Navigation
 
-Die untere Leiste bietet jederzeit drei Buttons:
+Die untere Leiste bietet jederzeit vier Buttons:
 
 | Button | Funktion |
 | --- | --- |
 | ⌂ **Start** | Zur Server-Startseite zurückkehren |
 | ↻ **Neu laden** | Aktuelle Seite neu laden |
+| ⇧ **Warteschlange** | Wartende und fehlgeschlagene native Uploads anzeigen oder erneut versuchen |
 | ⚙ **Einstellungen** | Serverprofile und Adresse verwalten |
 
 Die Zurück-Taste navigiert im WebView, solange Seitenverlauf vorhanden ist; andernfalls wird die App beendet. Links zu anderen Hosts werden im Browser geöffnet.
@@ -28,7 +29,7 @@ Nach dem Speichern öffnet die App automatisch den gewählten Server. Profile we
 
 - In der Serveroberfläche **Fotos auswählen** antippen. Die Android-Dateiauswahl erlaubt die Mehrfachauswahl von Bildern und Videos.
 - Für die Kameraaufnahme wird `MediaStore.ACTION_IMAGE_CAPTURE` mit einem internen `ContentProvider` (`content://at.fotoupload.app.camera/capture.jpg`) verwendet. Das Foto landet im Cache der App und wird anschließend übernommen.
-- Aus anderen Apps teilen: **Teilen → Foto-Upload**. Die App liest `ACTION_SEND` bzw. `ACTION_SEND_MULTIPLE` (Bilder/Videos), zeigt nach dem Laden der Startseite eine native Albumauswahl und öffnet das gewünschte Album. Bei Bedarf zuerst anmelden, dann **Fotos auswählen** antippen; die vorgemerkten Dateien werden automatisch übernommen.
+- Aus anderen Apps teilen: **Teilen → Foto-Upload**. Die App liest `ACTION_SEND` bzw. `ACTION_SEND_MULTIPLE`, kopiert die Medien sofort in ihren privaten Speicher, fragt Album und Albumpasswort ab und übergibt die Einträge an WorkManager. Dadurch läuft der Upload unabhängig von der WebView und wartet bei fehlendem Netz automatisch.
 - Während einer Übertragung meldet die Serveroberfläche an die App, dass ein Upload aktiv ist. Der **`UploadService`** läuft als Vordergrunddienst (`dataSync`) mit einer dauerhaften Benachrichtigung „Upload läuft" und meldet nach Abschluss „Upload abgeschlossen".
 
 ## Galerie und Downloads
@@ -38,6 +39,12 @@ Die Galerie und die Verwaltung sind die Oberfläche des Servers. Downloads werde
 ## Offline-Fallback
 
 Ist der Server nicht erreichbar, zeigt die App eine Seite **„Server nicht erreichbar"** mit den Optionen **Erneut versuchen** und **Serveradresse ändern**.
+
+Die native Warteschlange bleibt bei App- und Geräteneustarts erhalten. Ein gerade unterbrochener Eintrag wird beim nächsten Worker-Lauf wieder auf „wartend“ gesetzt. Erfolgreich hochgeladene temporäre Kopien werden sofort gelöscht; dauerhaft abgelehnte Einträge können nach Korrektur des Kennworts erneut geteilt werden.
+
+## Sprache und Bedienungshilfen
+
+Alle nativen Texte sind auf Deutsch und Englisch vorhanden und folgen der Android-Systemsprache. Die untere Navigation besitzt eindeutige TalkBack-Namen, Überschriften sind als solche markiert und Passwort-, Profil- sowie Warteschlangendialoge können vollständig per Screenreader bedient werden.
 
 ## Berechtigungen
 
