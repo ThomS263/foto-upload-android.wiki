@@ -3,7 +3,7 @@
 Die Android-App ist die Begleit-App zum selbst betriebenen [Foto-Upload-Server](https://github.com/ThomS263/foto-upload). Beim ersten Start wird die eigene Serveradresse eingegeben; Alben, Upload, Galerie und Verwaltung werden anschließend vom eigenen Server geladen. Die App verbindet die Serveroberfläche mit nativen Android-Funktionen.
 
 - Repository: <https://github.com/ThomS263/foto-upload-android>
-- Aktuelle Version: **1.12.0** (`versionCode 17`)
+- Aktuelle Version: **1.12.1** (`versionCode 18`)
 - Unterstützte Android-Versionen: **Android 8.0 (API 26)** und neuer, Ziel-API 35
 - Server: <https://github.com/ThomS263/foto-upload> (ZIP-Downloads benötigen Server ≥ 3.0.3)
 
@@ -35,6 +35,7 @@ Die Android-App ist die Begleit-App zum selbst betriebenen [Foto-Upload-Server](
 | 1.10 | Verbesserte Serverdiagnose mit Versions- und Transportanzeige |
 | 1.11 | Modernisiertes Android-Buildsystem, echte Host-Policy-Tests und strengere Prüfung lokaler HTTP-Adressen |
 | 1.12 | Native Offline-Warteschlange, WorkManager-Hintergrundupload, vollständige Übersetzung und TalkBack-Überarbeitung |
+| 1.12.1 | Android-14+-Korrektur für den vorgeschriebenen Vordergrunddiensttyp `dataSync` |
 
 ## Weiterführende Seiten
 

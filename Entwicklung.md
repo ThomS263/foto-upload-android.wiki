@@ -27,7 +27,7 @@ gradle/wrapper/                       Gradle 8.11.1
 | `minSdk` | 26 (Android 8.0) |
 | `targetSdk` / `compileSdk` | 35 |
 | `buildToolsVersion` | 35.0.0 |
-| `versionCode` / `versionName` | 17 / 1.12.0 |
+| `versionCode` / `versionName` | 18 / 1.12.1 |
 | Gradle | 8.11.1 (Wrapper) |
 | Android Gradle Plugin | 8.9.3 |
 | Java (CI) | Temurin 17 |
